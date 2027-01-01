@@ -1,12 +1,12 @@
 <center>
-    <img src="img/title.png" alt="Zeal Native Emulator" />
+    <img src="img/title.png" alt="Z80 MS-AUS Native Emulator" />
 </center>
 
 <center>
     <img src="img/screenshot.png" alt="Screenshot" />
 </center>
 
-This project is a software emulator for Zeal 8-bit Computer: a homebrew 8-bit computer based on a Z80 CPU.
+This project is a software emulator for Z80 AUT-8 BIT Computer: a homebrew 8-bit computer based on a Z80 CPU.
 
 The emulator core is written in C, and runs natively on desktop platforms. It uses a CPU software renderer, and is designed to precisely replicate the behavior of the original hardware.
 
